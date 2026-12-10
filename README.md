@@ -26,6 +26,10 @@ The installer downloads `3DGEN-<version>.zip` from the
 [latest release](https://github.com/mixocreative/mixo3dgen-releases/releases/latest), checks its SHA-256 (a fingerprint
 that proves the file is the real one) against `SHA256SUMS.txt`, and installs nothing if they differ.
 
+**Or double-click:** download `3DGEN-Setup-<version>.exe` from the latest release and run it (Windows may say
+"Windows protected your PC": **More info**, then **Run anyway**; the file is not signed). Read the licence to the end,
+tick **I have read the whole licence**, accept, keep `C:\3DGEN`, install. 3DGEN does not ask for the licence again.
+
 ## 2. Open
 
 Double-click **3DGEN** on your desktop. Without shortcuts, double-click the file on the installer's `Run :` line in
